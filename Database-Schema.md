@@ -1,1 +1,1 @@
-![db schema](UrbanSteps.png)
+![db schema](images/UrbanSteps.png)
