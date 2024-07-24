@@ -1,1 +1,1 @@
-![db schema](UrbanStepsDb.png)
+![UrbanStepsDb.png](https://github.com/dianapnle/UrbanSteps/blob/main/UrbanStepsDb.png)
