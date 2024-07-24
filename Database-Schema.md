@@ -1,1 +1,1 @@
-![UrbanStepsDb.png](https://github.com/dianapnle/UrbanSteps/blob/main/UrbanStepsDb.png)
+![UrbanStepsDb.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/UrbanStepsDb.png)
