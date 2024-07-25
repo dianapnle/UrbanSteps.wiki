@@ -1,36 +1,39 @@
 # MVP List
 
-## Servers
-* Users should be able to view all publicly created servers.
-* Users should be able to create new servers.
-* Users should be able to update servers they created.
-* Users should be able to delete servers they created.
+## Studios
+* Users should be able to view all created studios.
+* Users should be able to create new studios.
+* Users should be able to update details of the studio they created.
+* Users should be able to delete studios they created.
 
-## Channels
-* Users should be able to view all public channels in a server.
-* Users should be able to create new channels in a server they own.
-* Users should be able to update channels they created.
-* Users should be able to delete channels they created.
+## Reviews
+* Users should be able to view all reviews of a studio.
+* Users should be able to create new reviews for studios they have not already made a review for.
+* Users should be able to update reviews they created.
+* Users should be able to delete reviews they created.
 
-## Messages
-* Users should be able to view all messages in a channel.
-* Users should be able to create new messages.
-* Users should be able to update messages they sent.
-* Users should be able to delete messages they sent.
+## Classes
+* Users should be able to view all classes of a studio.
+* Users should be able to create a new class (if they are studio owner).
+* Users should be able to update classes they made.
+* Users should be able to delete classes they made.
 
-## Reactions
-* Users should be able to view all reactions on a message.
-* Users should be able to add reactions to a message.
-* Users should be able to remove their reaction(s) from a message.
+## Dance Styles
+* Users should be able to view all dance styles of a studio.
+* Users should be able to create a new dance style (if they are studio owner).
+* Users should be able to update dance styles they made.
+* Users should be able to delete dance styles they made.
+
+## Instructors
+* Users should be able to view all dance styles of a studio.
+* Users should be able to create a new dance style (if they are studio owner).
+* Users should be able to update dance styles they made.
+* Users should be able to delete dance styles they made.
 
 # Bonus
 
-## Threads
-* Users should be able to view all threads within a channel.
-* Users should be able to create a thread off of a message.
-
-## Direct Messages
-* Users should be able to view all direct messages between them and another user.
-* Users should be able to create new direct messages.
-* Users should be able to update messages they sent.
-* Users should be able to delete messages they sent.
+## Bookings
+* Users should be able to view all bookings of studio (if they are studio owner.
+* Users should be able to create a new booking.
+* Users should be able to update a booking they made.
+* Users should be able to delete a booking they made.
