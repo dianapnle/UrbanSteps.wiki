@@ -1,4 +1,6 @@
 # MVP List
+##Users
+* Users should be able to edit their profile (email / bio / instructor status)
 
 ## Studios
 * Users should be able to view all created studios.
@@ -21,7 +23,7 @@
 
 ## Instructors
 * Users should be able to view all instructors.
-* Studio owners should be able to create/assign an intructor.
+* Studio owners should be able to add an instructor to their studio (user that is marked as an instructor).
 * Studio owners should be able to update details of an instructor.
 * Studio owners should be able to delete an instructor.
 
