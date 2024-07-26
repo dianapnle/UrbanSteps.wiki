@@ -1,5 +1,5 @@
 # MVP List
-##Users
+## Users
 * Users should be able to edit their profile (email / bio / instructor status)
 
 ## Studios
