@@ -29,7 +29,7 @@
 * Users should be able to view all class events.
 * Studio owners should be able to create a class event.
 * Studio owners should be able to update a class event.
-* Studio owners should be able to delete an instructor.
+* Studio owners should be able to delete a class event.
 
 # Bonus
 
