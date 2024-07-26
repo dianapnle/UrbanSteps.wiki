@@ -18,22 +18,23 @@
 * Users should be able to update classes they made.
 * Users should be able to delete classes they made.
 
-## Dance Styles
-* Users should be able to view all dance styles of a studio.
-* Users should be able to create a new dance style (if they are studio owner).
-* Users should be able to update dance styles they made.
-* Users should be able to delete dance styles they made.
 
 ## Instructors
-* Users should be able to view all dance styles of a studio.
-* Users should be able to create a new dance style (if they are studio owner).
-* Users should be able to update dance styles they made.
-* Users should be able to delete dance styles they made.
+* Studio owners should be able to view all instructors.
+* Studio owners should be able to create/assign an intructor.
+* Studio owners should be able to update details of an instructor.
+* Studio owners should be able to delete an instructor.
+
+## Class Events
+* Users should be able to view all class events.
+* Studio owners should be able to create a class event.
+* Studio owners should be able to update a class event.
+* Studio owners should be able to delete an instructor.
 
 # Bonus
 
 ## Bookings
-* Users should be able to view all bookings of studio (if they are studio owner.
+* Studio owners should be able to view all bookings of studio.
 * Users should be able to create a new booking.
 * Users should be able to update a booking they made.
 * Users should be able to delete a booking they made.
