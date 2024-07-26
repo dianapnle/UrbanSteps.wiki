@@ -20,7 +20,7 @@
 
 
 ## Instructors
-* Studio owners should be able to view all instructors.
+* Users should be able to view all instructors.
 * Studio owners should be able to create/assign an intructor.
 * Studio owners should be able to update details of an instructor.
 * Studio owners should be able to delete an instructor.
