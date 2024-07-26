@@ -2,7 +2,7 @@
 
 # Sign Up:
 
-As a new user, I want to be able to create an account so that I can access the communication features.
+As a new user, I want to be able to create an account so that I can access the features.
 
 Acceptance Criteria:
 
@@ -21,7 +21,7 @@ Acceptance Criteria:
 
 # Log in:
 
-As a registered user, I want to be able to log in to my account securely to view all studios and their classes.
+As a registered user, I want to be able to log in to my account securely to view all studios.
 
 Acceptance Criteria:
   
@@ -39,18 +39,11 @@ As a registered user, I want to be able to log out of my account securely to ens
 
 Acceptance Criteria:
 * The user profile should have a "User Settings" button where I am redirected to my account settings.
+* User can mark themselves as a potential instructor.
 * The settings page should have my email, username, and a "Log Out" button.
 * After logging out, I should be redirected to the landing page.
 
-# Home Page
-
-As a logged in user, I should have a home page that gives me an overview of all the studios, my username alongside the "User Settings" button, and any direct messages.
-
-Acceptance Criteria:
-* I should see a list of studios.
-* Each studio should have the on image and upon hovering over I should see the server name.
-* I should be able to create a new studio from this section.
-* I should see a list of studios no matter which link I click on this website.
+# Home Page - List of Studios
 
 # Studio:
 ## Create:
@@ -58,32 +51,34 @@ As a user, I want to create a new studio and have it added to the list of studio
 
 Acceptance Criteria:
 
+* I should see a list of studios.
+* I should be able to filter studios that have classes with a specific dance style.
+* Each studio should have  a logo image and upon hovering over I should see the studio name.
 * There should be a 'Create Studio' button on the home page if the user logged in has NOT already made a studio.
-* Clicking the 'Create Studio' button should open a form that asks for the studio name and a studio icon.
+* Clicking the 'Create Studio' button should open a form that asks for the studio name and a studio icon and pic.
 * A user should not be able to submit an empty form when creating a studio.
 * If the studio input field is empty then the 'Create' button should be disabled.
 * After creation, I should be redirected to the new studio's overview page.
-* After creation, the studio should now be visible in the studios list in a drop down menu in the dashboard and homepage.
+* After creation, the studio should now be visible in the studios list in the homepage.
 
 ## Read:
-As a user, I want to view my studio and its associated classes, instructors, and styles.
+As a user, I want to view my studio and its details including associated reviews, classes, and instructors.
 
 Acceptance Criteria:
 * On the studio's overview, there should be a header with the studio icon and studio name.
 * The main content section should show the studio description, list of classes with instructors and dance styles.
 * There should be buttons labeled "Edit Studio" and "Delete Studio" on the studios overview if you are the owner in the top of the page.
-* On top of the page, I should be able to see a drop-down menu with list of all studios on the website.
-* There should be a button labeled 'Add Class' on the studio overview page that allows the user to add a new class to that studio.
+* There should be a button labeled 'Add Class' on the studio overview page that allows the studio owner to add a new class to that studio.
 
 ## Update:
-As the owner of a studio, I want the ability to update studio details, such as the studio name and icon.
+As the owner of a studio, I want the ability to update studio details, such as the studio name, description, picture, icon.
 
 Acceptance Criteria:
 
-* As the owner of a server, I should be able to click the ‘Edit’ button at the top of the page.
+* As the owner of a studio, I should be able to click the ‘Edit’ button at the top of the page in the studio detail page.
 * There should be a modal that pops up with a title of ‘Update Studio’.
-* There should be input fields for the studio name, description, and studio icon with the current studio data prepopulating the form.
-* The name, description, and icon fields should be required.
+* There should be input fields for the studio name, description, icon, and picture with the current studio data prepopulating the form.
+* The name, description, icon, and picture should be required.
 * There should be red error messages for each input if they do not pass validation.
 * When changes are saved, the updated details should be reflected in the studio overview automatically.
 
@@ -92,13 +87,12 @@ As the owner of a studio, I want to be able to delete that studio.
 
 Acceptance Criteria:
 
-* As the owner of a studio, I should be able to click the ‘Delete’ button at the top of the page in the overview.
+* As the owner of a studio, I should be able to click the ‘Delete’ button at the top of the page in the studio detail page.
 * A modal should pop up with the title 'Confirm Delete'.
 * There should be a warning that all associated classes will be deleted.
 * There should be 'Cancel' and 'Delete' buttons.
 * Confirming the deletion should permanently remove the list of studios.
 * Upon successful deletion, I should be redirected to the home page with list of studios.
-* Since each user is only able to own one studio, the "Create Studio" should be present and not present if user already is an owner of a studio.
 
 
 # Classes:
@@ -109,7 +103,7 @@ As the owner of the studio, I want to create a new class.
 Acceptance Criteria:
 
 * On the studio overview, there should be an "Create Class" button.
-* Clicking the "Create Class" button should open a form that asks for the Class's dance style(drop down menu), description, price, dance style(drop down menu), and instructor(drop down menu).
+* Clicking the "Create Class" button should open a form that asks for the Class's description, price, dance style(drop down menu), and instructor(drop down menu).
 * A user should not be able to submit an empty form when creating a class.
 * There should be red error messages for each input if they do not pass validations.
 * After creation, the class should be visible in the class list on the studio overview.
@@ -127,7 +121,7 @@ As the owner of a channel, I want the ability to update class details, such as t
 
 Acceptance Criteria:
 
-* As the owner of a class, I should be able to click an 'Edit Class' button next to the class name.
+* As the owner of the studio, I should be able to click an 'Edit Class' button next to the class name.
 * Upon clicking the 'Edit' button, a modal should open with a title of ‘Update Class’.
 * There should be an input for the class name with the current class name, description, style, price, and instructor prepopulating the form.
 * These fields should all be required.
@@ -149,70 +143,82 @@ Acceptance Criteria:
 # Instructor:
 
 ## Create:
-As a user, I want to create an "instructor" for a dance class.
+As a user, I want to have a list of instructors in the studio detail page.
 
 Acceptance Criteria:
 
-* There should be a list of users on the website.
-* I should be able to assign a user as an instructor for a class.
-* Choosing an instructor should take remove that user from the list of users that can be assigned.
-* I should not be able to send an empty message.
-* The sent message should appear in the message list.
+* There should be a list of instructors in the studio detail page.
+* There is a button after list of instructors labeled "Create instructor".
+* Upon clicking this button, a modal pops open with a form to create a new instructor.
+* One of the fields will have a dropdown of users that have indicated they were an instructor and choosing one will prepopulate the form.
+* Form includes a profile pic (optional).
+* Error validations should show if any fields are empty.
 
 ## Read:
-As a user, I want to view messages in a channel.
+As a user or studio owner, I would like to be able view all instructors in the studio detail page.
 
 Acceptance Criteria:
 
-* The message list should display messages in chronological order.
-* Each message should show the sender's username, timestamp and message content.
+* Each instructor should have the profile pic displayed with name.
 
 ## Update:
-As the owner of a message, I want to be able to edit my messages.
+As the studio owner, I want to be able to edit the details of the instructor.
 
 Acceptance Criteria:
 
-* Upon hovering over my own message, I should see an "Edit" button.
-* Clicking the "Edit" button should make the message editable.
-* The edited message should show a "Save" button to confirm the changes.
-* The edited message should show an "(edited)" label next to the timestamp.
+* Upon clicking on one of the instructors in the instructor list on the studio detail page, it redirects to a link that has details of the instructor.
+* There should be a "Edit" button on the top of the page.
+* Upon clicking, a modal pops up with current data prepopulated in the fields.
+* After submitting, I should be redirected to the details of the instructor with details updated.
 
 ## Delete:
-As the owner of a message, I want to be able to delete my messages.
+As studio owner, I want to be able to delete an instructor from my list of instructors.
 
 Acceptance Criteria:
 
-* Upon hovering over my own message, I should see a "Delete" button.
+* Upon clicking on one of the instructors in the instructor list on the studio detail page, it redirects to a link that has details of the instructor.
+* There should be a "Delete" button on the top of the page.
 * Clicking the "Delete" button should prompt a confirmation modal.
-* Confirming the deletion should remove the message from the message list.
+* Confirming the deletion should remove the instructor and be redirected to the studio detail page with instructors list updated.
 
-# Reactions:
+# Class Events:
 
 ## Create:
-As a user, I want to add reactions to messages to express my emotions or responses quickly.
+As a studio owner, I want to see a list of all dates and times of a particular class when I click on a class.
 
 Acceptance Criteria:
 
-* There should be an "Add Reaction" button/icon next to each message.
-* Clicking the "Add Reaction" button/icon should open a list of available emojis.
-* I should be able to select an emoji to react to the message.
-* The selected reaction should appear below the message, along with a count.
-* The count for a reaction should increase by one per user if multiple users add the same reaction.
+* When I click on a class, I should see all current dates and times of this particular class.
+* Clicking the "Add Class Event" button should open a form with input fields for price, start time, and end time.
+* This button only appears for studio owner.
+* Upon submitting the form, I should see this new class event added to the list of class events.
 
 ## Read:
-As a user, I want to view reactions to messages to see how others have responded.
+As a user, I want to see list of all class events of this particular class.
 
 Acceptance Criteria:
 
-* Reactions should be displayed below each message.
-* Each reaction should display the emoji and the count of users who have reacted with that emoji.
-* Hovering over a reaction should display a tooltip with the usernames of users who added that reaction.
+* Dates and times should be listed for upcoming class events.
+
+## Update:
+
+As a studio owner, I want to be able to update the class event's details.
+
+Acceptance Criteria:
+
+* There should be a "Edit" button next to each class event listed.
+* Upon clicking, a modal pops up with current data prepopulated in the fields.
+* After submitting, I should see the updated details in the list of class details page.
 
 ## Delete:
-As a user, I want to be able to delete my reaction.
+As a studio owner, I want to be able to delete a class event.
 
 Acceptance Criteria:
 
-* The user should be able to remove the reaction.
-* If I click on a reaction I have added to a message, it should decrease the count of that reaction.
-* If the count of the reaction will decrease to zero upon deletion, it should also remove the reaction emoji from the message.
+* There should be a "Delete" button next to each class event listed.
+* As the studio owner, I should be able to click a ‘Delete’ button next to the class event.
+* Upon clicking the 'Delete' button, a modal should pop up with the title 'Confirm Delete'.
+* There should be a warning that all associated information will be deleted.
+* There should be 'Cancel' and 'Delete' buttons.
+* Confirming the deletion should permanently remove the class event.
+* Upon successful deletion, I should see the class event removed from the class details page.
