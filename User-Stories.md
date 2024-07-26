@@ -21,7 +21,7 @@ Acceptance Criteria:
 
 # Log in:
 
-As a registered user, I want to be able to log in to my account securely to access my the servers I am a member of.
+As a registered user, I want to be able to log in to my account securely to view all studios and their classes.
 
 Acceptance Criteria:
   
@@ -44,117 +44,118 @@ Acceptance Criteria:
 
 # Home Page
 
-As a logged in user, I should have a home page that gives me an overview of all the servers I am a part of, my username alongside the "User Settings" button, and any direct messages.
+As a logged in user, I should have a home page that gives me an overview of all the studios, my username alongside the "User Settings" button, and any direct messages.
 
 Acceptance Criteria:
-* I should see a list of servers I have joined on the left.
-* Each server should have the on image and upon hovering over I should see the server name.
-* I should be able to create or join a new server from this section.
-* I should see a list of channels within each server.
+* I should see a list of studios.
+* Each studio should have the on image and upon hovering over I should see the server name.
+* I should be able to create a new studio from this section.
+* I should see a list of studios no matter which link I click on this website.
 
-# Server:
+# Studio:
 ## Create:
-As a user, I want to create a new server so that I can organize my channels and invite members.
+As a user, I want to create a new studio and have it added to the list of studios.
 
 Acceptance Criteria:
 
-* There should be a 'Create Server' button on the home page.
-* Clicking the 'Create Server' button should open a form that asks for the server name and optionally, a server icon.
-* A user should not be able to submit an empty form when creating a server.
-* If the server input field is empty then the 'Create' button should be disabled.
-* After creation, I should be redirected to the new server's overview page with a welcome message.
-* After creation, the server should now be visible in the server list on the user's dashboard.
+* There should be a 'Create Studio' button on the home page if the user logged in has NOT already made a studio.
+* Clicking the 'Create Studio' button should open a form that asks for the studio name and a studio icon.
+* A user should not be able to submit an empty form when creating a studio.
+* If the studio input field is empty then the 'Create' button should be disabled.
+* After creation, I should be redirected to the new studio's overview page.
+* After creation, the studio should now be visible in the studios list in a drop down menu in the dashboard and homepage.
 
 ## Read:
-As a user, I want to view all my servers and their associated channels.
+As a user, I want to view my studio and its associated classes, instructors, and styles.
 
 Acceptance Criteria:
-* On the server overview, there should be a header with the server icon and server name.
-* On top of the page, I should be able to see a drop-down menu labeled with the sever name.
-* The drop-down menu should have buttons labeled 'Create channel', 'Edit' and 'Delete'.
-* The main content section should show the server description and a list of channels.
-* There should be a button labeled 'Add Channel' on the server details page that allows the user to add a new channel to that server.
+* On the studio's overview, there should be a header with the studio icon and studio name.
+* The main content section should show the studio description, list of classes with instructors and dance styles.
+* There should be buttons labeled "Edit Studio" and "Delete Studio" on the studios overview if you are the owner in the top of the page.
+* On top of the page, I should be able to see a drop-down menu with list of all studios on the website.
+* There should be a button labeled 'Add Class' on the studio overview page that allows the user to add a new class to that studio.
 
 ## Update:
-As the owner of a server, I want the ability to update server details, such as the server name and icon.
+As the owner of a studio, I want the ability to update studio details, such as the studio name and icon.
 
 Acceptance Criteria:
 
-* As the owner of a server, I should be able to click the ‘Edit’ button from the drop-down.
-* There should be a modal with a title of ‘Update Server’.
-* There should be input fields for the server name and server icon with the current server data prepopulating the form.
-* The name and icon fields should be required.
+* As the owner of a server, I should be able to click the ‘Edit’ button at the top of the page.
+* There should be a modal that pops up with a title of ‘Update Studio’.
+* There should be input fields for the studio name, description, and studio icon with the current studio data prepopulating the form.
+* The name, description, and icon fields should be required.
 * There should be red error messages for each input if they do not pass validation.
-* When changes are saved, the updated details should be reflected in the server overview.
+* When changes are saved, the updated details should be reflected in the studio overview automatically.
 
 ## Delete:
-As the owner of a server, I want to be able to delete a server that is no longer needed.
+As the owner of a studio, I want to be able to delete that studio.
 
 Acceptance Criteria:
 
-* As the owner of a server, I should be able to click the ‘Delete’ button from the drop-down.
+* As the owner of a studio, I should be able to click the ‘Delete’ button at the top of the page in the overview.
 * A modal should pop up with the title 'Confirm Delete'.
-* There should be a warning that all associated channels will be deleted.
+* There should be a warning that all associated classes will be deleted.
 * There should be 'Cancel' and 'Delete' buttons.
-* Confirming the deletion should permanently remove the server and its associated channels.
-* Upon successful deletion, I should be redirected to the home page.
+* Confirming the deletion should permanently remove the list of studios.
+* Upon successful deletion, I should be redirected to the home page with list of studios.
+* Since each user is only able to own one studio, the "Create Studio" should be present and not present if user already is an owner of a studio.
 
 
-# Channel:
+# Classes:
 
 ## Create:
-As a server member, I want to create a new channel within a server.
+As the owner of the studio, I want to create a new class.
 
 Acceptance Criteria:
 
-* On the server overview, there should be an "Add Channel" button.
-* Clicking the "Add Channel" button should open a form that asks for the channel name.
-* A user should not be able to submit an empty form when creating a channel.
+* On the studio overview, there should be an "Create Class" button.
+* Clicking the "Create Class" button should open a form that asks for the Class's dance style(drop down menu), description, price, dance style(drop down menu), and instructor(drop down menu).
+* A user should not be able to submit an empty form when creating a class.
 * There should be red error messages for each input if they do not pass validations.
-* After creation, the channel should be visible in the channel list on the server overview.
+* After creation, the class should be visible in the class list on the studio overview.
 
 ## Read:
-As a user, I want to view all channels within a server.
+As a user, I want to view all classes at a studio.
 
 Acceptance Criteria:
 
-* From the server overview, I should see a list of all channels within that server.
-* Clicking on any channel should open the channel and show the message history.
+* From the studio overview, I should see a list of all classes within that studio.
+* Clicking on any class should open the class and show details of the class.
 
 ## Update:
-As the owner of a channel, I want the ability to update channel details, such as the channel name.
+As the owner of a channel, I want the ability to update class details, such as the class's name, style, description, price, and instructor.
 
 Acceptance Criteria:
 
-* As the owner of a channel, I should be able to click an 'Edit' button next to the channel name.
-* Upon clicking the 'Edit' button, a modal should open with a title of ‘Update Channel’.
-* There should be an input for the channel name with the current channel name prepopulating the form.
-* The name should be required.
+* As the owner of a class, I should be able to click an 'Edit Class' button next to the class name.
+* Upon clicking the 'Edit' button, a modal should open with a title of ‘Update Class’.
+* There should be an input for the class name with the current class name, description, style, price, and instructor prepopulating the form.
+* These fields should all be required.
 * There should be red error messages if the input does not pass validation.
-* When changes are saved, the updated name should be reflected in the channel list.
+* When changes are saved, the updated information should be reflected in the list of classes.
 
 ## Delete:
-As the owner of a channel, I want to be able to delete a channel that is no longer needed.
+As the owner of a channel, I want to be able to delete a class that is no longer provided.
 
 Acceptance Criteria:
 
-* As the owner of a channel, I should be able to click a ‘Delete’ button next to the channel name.
+* As the owner of a class, I should be able to click a ‘Delete’ button next to the class name.
 * Upon clicking the 'Delete' button, a modal should pop up with the title 'Confirm Delete'.
-* There should be a warning that all associated messages will be deleted.
+* There should be a warning that all associated information will be deleted.
 * There should be 'Cancel' and 'Delete' buttons.
-* Confirming the deletion should permanently remove the channel and its associated messages.
-* Upon successful deletion, I should be redirected to the server default channel if it exists.
+* Confirming the deletion should permanently remove the class and its associated data.
+* Upon successful deletion, I should be redirected to the studio overview if it exists.
 
-# Messages:
+# Instructor:
 
 ## Create:
-As a user, I want to send messages in a channel to communicate with other members.
+As a user, I want to create an "instructor" for a dance class.
 
 Acceptance Criteria:
 
-* There should be a message input field at the bottom of the channel view.
-* I should be able to type a message in the input field.
-* Pressing 'Enter' should send the message.
+* There should be a list of users on the website.
+* I should be able to assign a user as an instructor for a class.
+* Choosing an instructor should take remove that user from the list of users that can be assigned.
 * I should not be able to send an empty message.
 * The sent message should appear in the message list.
 
