@@ -135,7 +135,7 @@ Acceptance Criteria:
 * When changes are saved, the updated information should be reflected in the list of classes.
 
 ## Delete:
-As the owner of a channel, I want to be able to delete a class that is no longer provided.
+As the owner of a class, I want to be able to delete a class that is no longer provided.
 
 Acceptance Criteria:
 
