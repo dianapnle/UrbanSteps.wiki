@@ -1,4 +1,5 @@
-![LoginSignup.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/LoginSignup.png)
+![Login.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/Login.png)
 ![Homepage.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/Homepage.png)
+![Studios.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/Studios.png)
 ![Classes.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/Classes.png)
 ![Instructors.png](https://github.com/dianapnle/UrbanSteps/blob/main/images/Instructors.png)
