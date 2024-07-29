@@ -103,7 +103,7 @@ As the owner of the studio, I want to create a new class.
 Acceptance Criteria:
 
 * On the studio overview, there should be an "Create Class" button.
-* Clicking the "Create Class" button should open a form that asks for the Class's description, price, dance style(drop down menu), and instructor(drop down menu).
+* Clicking the "Create Class" button should open a form that asks for the Class's name, description, price, dance style(drop down menu), and instructor(drop down menu).
 * A user should not be able to submit an empty form when creating a class.
 * There should be red error messages for each input if they do not pass validations.
 * After creation, the class should be visible in the class list on the studio overview.
