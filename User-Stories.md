@@ -2,12 +2,12 @@
 
 # Sign Up:
 
-As a new user, I want to be able to create an account so that I can access the features.
+As a new user, I want to be able to create an account so that I can access all the features. When not logged in, studios and classes can still be viewed.
 
 Acceptance Criteria:
 
 * When logged out, I should see a "Log In" button in the navigation bar.
-* Upon clicking the "Log In" button, I should be directed to a Log In form.
+* Upon clicking the "Log In" button, a login modal should pop up.
 * At the bottom of the form, there should be a hyperlink labeled "Register" if I have no account.
 * Upon clicking the "Register" hypertext, I should be directed to a "Create an account" form.
 * The page should include a field asking for an email.
@@ -38,8 +38,8 @@ Acceptance Criteria:
 As a registered user, I want to be able to log out of my account securely to ensure security of my information.
 
 Acceptance Criteria:
-* The user profile should have a "User Settings" button where I am redirected to my account settings.
-* User can mark themselves as a potential instructor.
+* When logged in, the user drop down should have first name, email, and "manage studios" hyperlink.
+* User can mark themselves as a potential instructor when signing up. Doing so will add them to a list of available instructors for all studios on the website.
 * The settings page should have my email, username, and a "Log Out" button.
 * After logging out, I should be redirected to the landing page.
 
@@ -55,7 +55,7 @@ Acceptance Criteria:
 * I should be able to filter studios that have classes with a specific dance style.
 * Each studio should have  a logo image and upon hovering over I should see the studio name.
 * There should be a 'Create Studio' button on the home page if the user logged in has NOT already made a studio.
-* Clicking the 'Create Studio' button should open a form that asks for the studio name and a studio icon and pic.
+* Clicking the 'Create Studio' button should open a form that asks for the studio name and a studio icon and picture.
 * A user should not be able to submit an empty form when creating a studio.
 * If the studio input field is empty then the 'Create' button should be disabled.
 * After creation, I should be redirected to the new studio's overview page.
@@ -102,11 +102,11 @@ As the owner of the studio, I want to create a new class.
 
 Acceptance Criteria:
 
-* On the studio overview, there should be an "Create Class" button.
-* Clicking the "Create Class" button should open a form that asks for the Class's name, description, price, dance style(drop down menu), and instructor(drop down menu).
+* On the studio overview, there should be a "Edit Instructors/Classes" button.
+* Clicking the "Edit Instructors/Classes" button should redirect to managing instructors and classes page. On this page, there should be a "Add Class" button. Upon clicking that, a modal should open and ask for a class's name, description, price, dance style(drop down menu), and instructor(drop down menu).
 * A user should not be able to submit an empty form when creating a class.
 * There should be red error messages for each input if they do not pass validations.
-* After creation, the class should be visible in the class list on the studio overview.
+* After creation, the modal should close and the class should be added automatically in the class list on the studio overview.
 
 ## Read:
 As a user, I want to view all classes at a studio.
@@ -122,23 +122,23 @@ As the owner of a channel, I want the ability to update class details, such as t
 Acceptance Criteria:
 
 * As the owner of the studio, I should be able to click an 'Edit Class' button next to the class name.
-* Upon clicking the 'Edit' button, a modal should open with a title of ‘Update Class’.
+* Upon clicking the 'Edit' button, a modal should open with a title of ‘Modify Class’.
 * There should be an input for the class name with the current class name, description, style, price, and instructor prepopulating the form.
 * These fields should all be required.
 * There should be red error messages if the input does not pass validation.
-* When changes are saved, the updated information should be reflected in the list of classes.
+* When changes are saved, the updated information should be reflected in the list of classes automatically.
 
 ## Delete:
-As the owner of a class, I want to be able to delete a class that is no longer provided.
+As the owner of a class, I want to be able to delete a class.
 
 Acceptance Criteria:
 
 * As the owner of a class, I should be able to click a ‘Delete’ button next to the class name.
 * Upon clicking the 'Delete' button, a modal should pop up with the title 'Confirm Delete'.
 * There should be a warning that all associated information will be deleted.
-* There should be 'Cancel' and 'Delete' buttons.
+* There should be 'Yes (Delete)' and 'No (Keep)' buttons.
 * Confirming the deletion should permanently remove the class and its associated data.
-* Upon successful deletion, I should be redirected to the studio overview if it exists.
+* Upon successful deletion, I should see the class removed on the studio detail manage page.
 
 # Instructor:
 
